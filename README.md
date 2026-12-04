@@ -89,10 +89,10 @@ starting December 11, 2026, at 12:00 PM (BST).
 
 ## Team
 
-- Member 1:
-- Member 2:
-- Member 3:
-- Member 4:
+- Member 1: Asif Anjum Niloy
+- Member 2:Siratul Araf Ahammed
+- Member 3:Mohammad Faiyaz Mazumder
+- Member 4:Muntafid Islam Nafsi
 
 ## AI and Third-Party Tool Disclosure
 
